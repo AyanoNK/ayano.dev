@@ -117,10 +117,10 @@
     - SCSS
     - REST
   roles:
-    - id: development-coordinator
+    - id: tech-lead
       title:
-        en: Development Coordinator
-        es: Coordinador de Desarrollo
-        ja: 開発コーディネーター
+        en: Tech Lead
+        es: Líder Técnico
+        ja: テックリード
       start: "2020-09"
       end: "2020-12"
