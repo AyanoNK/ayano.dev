@@ -9,5 +9,13 @@ technologies:
   - Airflow
   - Python
   - Polars
+  - React
+  - Redis
   - AWS S3
   - AWS RDS
+  - AWS Lambda
+  - AWS AppSync
+  - AWS DynamoDB
+  - AWS Athena
+  - AWS Glue
+  - AWS QuickSight
