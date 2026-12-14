@@ -11,6 +11,13 @@ technologies:
   - GraphQL
   - Apollo
   - AWS SQS
+  - AWS SNS
+  - AWS RDS
+  - AWS S3
+  - AWS API Gateway
+  - AWS Lambda
+  - AWS Step Functions
+  - AWS STS
   - Kafka
   - PostgreSQL
   - Terraform

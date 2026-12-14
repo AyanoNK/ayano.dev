@@ -102,6 +102,10 @@
 "AWS DynamoDB": { kind: platform, group: AWS }
 "AWS Athena": { kind: platform, group: AWS }
 "AWS QuickSight": { kind: platform, group: AWS }
+"AWS SNS": { kind: platform, group: AWS }
+"AWS API Gateway": { kind: platform, group: AWS }
+"AWS Step Functions": { kind: platform, group: AWS }
+"AWS STS": { kind: platform, group: AWS }
 "Kafka": { kind: platform }
 "Splunk": { kind: platform }
 "SignalFX": { kind: platform }
